@@ -1,0 +1,6 @@
+{
+  "name": "CareBridge — Elder Care Coordination",
+  "description": "Home-based elder care coordination, daily medication tracker, bilingual voice AI assistant, and family shift handover platform with local-only SQLite storage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
